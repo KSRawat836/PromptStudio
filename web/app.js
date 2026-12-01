@@ -121,6 +121,14 @@ async function analyze({ scroll = true } = {}) {
       }));
       result.combined.engine = "memory · llama3.1:8b";
       result.meta.tokens_after = Math.ceil(m.text.length / 4);
+      if (m.parts.length) {
+        const re = await api("/api/analyze", { prompt: m.text, mode: $("mode").value, level: $("level").value });
+        result.score.after = re.score.before;           // grade of the prompt actually shown
+        result.score.delta = result.score.after - result.score.before;
+      } else {
+        result.score.after = result.score.before;       // nothing changed, so no gain
+        result.score.delta = 0;
+      }
     } catch (err) {
       showError(`Memory merge failed: ${err.message}`);
       result.combined.text = prompt;
