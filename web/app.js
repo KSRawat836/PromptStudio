@@ -56,7 +56,48 @@ async function loadExamples() {
   }
 }
 
+/* ------------------------------------------------------- memory-only merge */
+// The merged prompt is built only from parts the memory layer produced.
+// Parts that fell back to a template are dropped entirely.
+function memoryOnlyText(prompt, mem) {
+  const parts = (mem.parts || []).filter((p) => p.source === "memory");
+  if (!parts.length) return prompt.trim();
+  const label = (p) => p.part.charAt(0).toUpperCase() + p.part.slice(1).replace(/_/g, " ");
+  return [`Task: ${prompt.trim()}`]
+    .concat(parts.map((p) => `${label(p)}: ${p.text}`))
+    .join("\n");
+}
+
+async function fetchMemoryMerged(prompt) {
+  const mem = await api("/api/enhance-memory", { prompt });
+  const used = (mem.parts || []).filter((p) => p.source === "memory");
+  return {
+    text: memoryOnlyText(prompt, mem),
+    parts: used,
+    dropped: (mem.parts || []).filter((p) => p.source !== "memory").map((p) => p.part),
+  };
+}
+
 /* ---------------------------------------------------------------- analyze */
+async function runMemory() {
+  const prompt = $("prompt").value.trim();
+  if (!prompt) { showError("Type a prompt first."); return; }
+  showError("");
+  $("run-memory").disabled = true;
+  try {
+    const m = await fetchMemoryMerged(prompt);
+    $("memory-out").textContent = m.text;
+    $("memory-parts").textContent = m.parts.length
+      ? m.parts.map((p) => `${p.part}: memory${p.fact_ids.length ? " [" + p.fact_ids.join(", ") + "]" : ""}`).join("  ·  ")
+      : "No memory facts matched this prompt — nothing added.";
+    $("memory-box").hidden = false;
+  } catch (err) {
+    showError(`Memory enhance failed: ${err.message}`);
+  } finally {
+    $("run-memory").disabled = false;
+  }
+}
+
 async function analyze({ scroll = true } = {}) {
   const prompt = $("prompt").value.trim();
   if (!prompt) { showError("Type a prompt first — even three words are enough."); return; }
@@ -71,6 +112,21 @@ async function analyze({ scroll = true } = {}) {
       mode: $("mode").value,
       level: $("level").value,
     });
+    try {
+      const m = await fetchMemoryMerged(prompt);
+      result.combined.text = m.text;
+      result.combined.addressed = m.parts.map((p) => p.part.replace(/_/g, " "));
+      result.combined.sections = m.parts.map((p) => ({
+        heading: p.part.replace(/_/g, " ").toUpperCase(), lines: [p.text], source: "memory",
+      }));
+      result.combined.engine = "memory · llama3.1:8b";
+      result.meta.tokens_after = Math.ceil(m.text.length / 4);
+    } catch (err) {
+      showError(`Memory merge failed: ${err.message}`);
+      result.combined.text = prompt;
+      result.combined.sections = [];
+      result.combined.addressed = [];
+    }
     state.result = result;
     render(result);
     const results = $("results");
@@ -106,7 +162,7 @@ function renderScore(r) {
 
   $("meta-task").innerHTML = `${esc(r.neural.task)}<small>${pct(r.neural.confidence)} confidence</small>`;
   $("meta-intent").innerHTML = `${esc(r.rubric.intent_name)}<small>${esc(r.rubric.strategy)} strategy</small>`;
-  $("meta-engine").innerHTML = `${esc(r.combined.engine === "rubric" ? "rule rubric" : r.combined.engine)}<small>driving the rewrite</small>`;
+  $("meta-engine").innerHTML = `${esc(r.combined.engine)}<small>driving the merge</small>`;
   $("meta-tokens").innerHTML = `${r.meta.tokens_before} → ${r.meta.tokens_after}<small>${Number(r.rubric.tokens.ratio).toFixed(1)}× tokens</small>`;
 }
 
@@ -206,10 +262,7 @@ function renderOutput(r) {
   }
 
   const changes = $("changes");
-  changes.innerHTML = (r.combined.engine === "compressed"
-    ? r.rubric.changes
-    : r.rubric.changes.concat(["Gap rewrite merged from the neural engine"])
-  ).map((c) => `<li>${esc(c)}</li>`).join("");
+  changes.innerHTML = r.rubric.changes.map((c) => `<li>${esc(c)}</li>`).join("");
 
   const versions = $("versions");
   versions.innerHTML = (r.rubric.versions || []).map(
@@ -230,11 +283,11 @@ function renderCompare(r) {
     `${r.meta.tokens_after} est. tokens · ${gapWord(r.combined.remaining.length)} · ` +
     `${r.combined.addressed.length} of 5 addressed`;
 
-  const changes = r.combined.engine === "compressed"
-    ? r.rubric.changes
-    : r.rubric.changes.concat([
-        `Neural gap rewrite merged (${r.combined.addressed.length} parts addressed)`,
-      ]);
+  const changes = [
+    r.combined.addressed.length
+      ? `Added from memory: ${r.combined.addressed.join(", ")}`
+      : "No memory facts matched — prompt left unchanged",
+  ];
   $("cmp-changes").innerHTML = changes.map((c) => `<li>${esc(c)}</li>`).join("");
 
   state.voted = null;
@@ -453,7 +506,7 @@ async function runOllama() {
     const data = await api("/api/ollama", {
       prompt: state.result.prompt,
       optimized: state.result.combined.text,
-      model: $("ollama-model").value.trim() || "llama3.2",
+      model: $("ollama-model").value.trim() || "llama3.1:8b",
       base_url: $("ollama-url").value.trim() || "http://localhost:11434",
     });
     $("ollama-out").innerHTML = `
@@ -486,6 +539,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   setupTabs();
   $("run").addEventListener("click", () => analyze());
+  $("run-memory").addEventListener("click", runMemory);
   $("copy").addEventListener("click", copyMerged);
   $("batch-run").addEventListener("click", runBatch);
   $("batch-download").addEventListener("click", downloadCsv);

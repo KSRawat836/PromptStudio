@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "user": "Karan",
+  "facts": [
+    {
+      "id": "f01",
+      "text": "Third-year B.Sc. Data Science student at MIT Academy of Engineering (MITAOE), Pune, in the Computer Engineering (Data Science) department.",
+      "topics": [
+        "student",
+        "college",
+        "data science",
+        "mitaoe",
+        "pune"
+      ],
+      "gaps": [
+        "context",
+        "audience"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f02",
+      "text": "Long-term goal is to build a quantum computing company; quantum computing is his main focus.",
+      "topics": [
+        "quantum",
+        "qc",
+        "company",
+        "goal",
+        "startup"
+      ],
+      "gaps": [
+        "purpose",
+        "context"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f03",
+      "text": "Not planning a career in DS/AI-ML; learns it for fun alongside his degree.",
+      "topics": [
+        "ml",
+        "ai",
+        "data science",
+        "learning",
+        "career"
+      ],
+      "gaps": [
+        "purpose"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f04",
+      "text": "Targets a US MS program for Fall 2028.",
+      "topics": [
+        "ms",
+        "grad school",
+        "gre",
+        "us",
+        "masters"
+      ],
+      "gaps": [
+        "purpose"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f10",
+      "text": "Writes Python and manages projects with uv, not pip/venv directly.",
+      "topics": [
+        "uv",
+        "packages",
+        "environment",
+        "dependencies"
+      ],
+      "gaps": [
+        "context",
+        "constraints"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f11",
+      "text": "Main machine is an Acer Predator laptop (i9-14900HX, RTX 4070), dual-boot Ubuntu/Windows; mostly works on Ubuntu.",
+      "topics": [
+        "laptop",
+        "ubuntu",
+        "linux",
+        "gpu",
+        "cuda",
+        "windows",
+        "hardware"
+      ],
+      "gaps": [
+        "context"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f12",
+      "text": "Uses Sublime Text as editor (not VS Code); prefers `subl` terminal commands.",
+      "topics": [
+        "editor",
+        "sublime",
+        "subl",
+        "terminal",
+        "vscode"
+      ],
+      "gaps": [
+        "context",
+        "constraints"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f13",
+      "text": "Uses git from the terminal and is solid with it.",
+      "topics": [
+        "git",
+        "github",
+        "commit",
+        "repo",
+        "terminal"
+      ],
+      "gaps": [
+        "context"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f14",
+      "text": "Runs local LLMs with Ollama (llama3.1 8b, Qwen2.5-Coder); no API keys, everything local.",
+      "topics": [
+        "ollama",
+        "llm",
+        "local",
+        "llama",
+        "qwen",
+        "model"
+      ],
+      "gaps": [
+        "context",
+        "constraints"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f15",
+      "text": "Knows SQL (queries, joins, aggregations); no big-data tools like Spark or Hadoop.",
+      "topics": [
+        "sql",
+        "database",
+        "query",
+        "joins",
+        "spark"
+      ],
+      "gaps": [
+        "audience"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f16",
+      "text": "Knows a good bit of assembly; comfortable with terminal and regedit; cautious about BIOS changes.",
+      "topics": [
+        "assembly",
+        "bios",
+        "regedit",
+        "systems",
+        "low level"
+      ],
+      "gaps": [
+        "audience",
+        "constraints"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f20",
+      "text": "Classical ML: comfortable with logistic regression, random forest, naive Bayes, MLP, sklearn pipelines, train/val/test splits, data leakage; can build a neural net from scratch in NumPy (backprop, gradient checking).",
+      "topics": [
+        "ml",
+        "sklearn",
+        "classifier",
+        "neural network",
+        "numpy",
+        "backprop",
+        "pipeline",
+        "model"
+      ],
+      "gaps": [],
+      "tag": "stated"
+    },
+    {
+      "id": "f21",
+      "text": "Still learning optimizers (SGD, Adam) and has not covered regularization, cross-validation/hyperparameter tuning, class imbalance, or metrics beyond accuracy (ROC-AUC, precision/recall, F1).",
+      "topics": [
+        "optimizer",
+        "adam",
+        "sgd",
+        "regularization",
+        "dropout",
+        "cross validation",
+        "f1",
+        "metrics",
+        "imbalance"
+      ],
+      "gaps": [
+        "audience"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f22",
+      "text": "Deep learning: has done class assignments on CNN, RNN and LSTM but no personal project with them; knows CNN kernels conceptually.",
+      "topics": [
+        "cnn",
+        "rnn",
+        "lstm",
+        "bilstm",
+        "deep learning",
+        "attention"
+      ],
+      "gaps": [
+        "audience"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f23",
+      "text": "Learning transformers from scratch; has not yet confirmed understanding of query/key/value, self-attention, multi-head attention, positional encoding, layer norm or encoder/decoder, so define these terms when used.",
+      "topics": [
+        "transformer",
+        "attention",
+        "bert",
+        "vit",
+        "encoder",
+        "decoder",
+        "embedding"
+      ],
+      "gaps": [
+        "audience",
+        "constraints"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f24",
+      "text": "Math: strong overall (cleared JEE), comfortable with matrix calculus; needs revision on MLE; not comfortable with MAP, KL divergence or Bayesian reasoning.",
+      "topics": [
+        "math",
+        "calculus",
+        "probability",
+        "mle",
+        "bayesian",
+        "kl divergence",
+        "linear algebra"
+      ],
+      "gaps": [
+        "audience"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f25",
+      "text": "No MLOps or deployment experience yet (no Docker, model serving, experiment tracking, CI/CD, cloud).",
+      "topics": [
+        "docker",
+        "deployment",
+        "mlops",
+        "cloud",
+        "serving",
+        "mlflow",
+        "ci"
+      ],
+      "gaps": [
+        "audience"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f30",
+      "text": "Has built his own AI agents with tool use/function calling, using LangChain and LangGraph.",
+      "topics": [
+        "agent",
+        "agentic",
+        "langchain",
+        "langgraph",
+        "tool calling",
+        "function calling"
+      ],
+      "gaps": [
+        "context",
+        "audience"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f31",
+      "text": "Rag-Streamlit: RAG app with Streamlit UI, file upload, vector DB and Ollama llama3.1 8b; v2 (Rag-Streamlit-V2-Multidoc) has multi-doc, per-chat collections and persistent chat history.",
+      "topics": [
+        "rag",
+        "streamlit",
+        "vector db",
+        "embeddings",
+        "retrieval",
+        "chroma",
+        "faiss",
+        "chat history"
+      ],
+      "gaps": [
+        "context"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f32",
+      "text": "Experimenting with bi-encoder, cross-encoder and ColBERT retrieval for fun; wants to build agents himself as graph nodes/tools.",
+      "topics": [
+        "bi-encoder",
+        "cross-encoder",
+        "colbert",
+        "reranking",
+        "retrieval",
+        "benchmark"
+      ],
+      "gaps": [
+        "context"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f33",
+      "text": "Prompt Studio: his learning project combining a BiLSTM+attention prompt analyser, a rule rubric, and a fusion layer, served with FastAPI and a plain web frontend; now adding a memory-based context filler.",
+      "topics": [
+        "prompt",
+        "enhancer",
+        "prompt studio",
+        "bilstm",
+        "fastapi",
+        "templates",
+        "memory",
+        "rubric",
+        "fusion"
+      ],
+      "gaps": [
+        "context"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f34",
+      "text": "grovers-scaling-benchmark: Grover's algorithm in Qiskit with sin^2 curve validation and Aer simulator scaling benchmarks (n=4 to 18); has IBM Quantum Open Plan access but has not run on real hardware yet.",
+      "topics": [
+        "grover",
+        "qiskit",
+        "aer",
+        "simulator",
+        "ibm",
+        "quantum",
+        "benchmark",
+        "noise",
+        "nisq",
+        "circuit"
+      ],
+      "gaps": [
+        "context"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f35",
+      "text": "Writing his own Grover's algorithm paper in IEEE LaTeX; wants it to be novel, not a rehash; has not written another paper before.",
+      "topics": [
+        "paper",
+        "grover",
+        "latex",
+        "ieee",
+        "research",
+        "writing",
+        "novel"
+      ],
+      "gaps": [
+        "context",
+        "purpose"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "f36",
+      "text": "Practicing DSA/LeetCode problems; wants to learn dynamic programming.",
+      "topics": [
+        "dsa",
+        "leetcode",
+        "dynamic programming",
+        "algorithms"
+      ],
+      "gaps": [
+        "context",
+        "purpose"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "p01",
+      "text": "Prefers simple, plain language over jargon-heavy phrasing.",
+      "topics": [
+        "explain",
+        "language",
+        "plain",
+        "simple"
+      ],
+      "gaps": [
+        "audience"
+      ],
+      "tag": "stated",
+      "always": true
+    },
+    {
+      "id": "p02",
+      "text": "Wants short answers; does not want long replies.",
+      "topics": [
+        "short",
+        "length",
+        "concise",
+        "brief"
+      ],
+      "gaps": [
+        "constraints"
+      ],
+      "tag": "stated",
+      "always": true
+    },
+    {
+      "id": "p03",
+      "text": "Wants steps written as a numbered or listed sequence, not paragraphs.",
+      "topics": [
+        "steps",
+        "list",
+        "numbered",
+        "format",
+        "instructions"
+      ],
+      "gaps": [
+        "output_format"
+      ],
+      "tag": "stated",
+      "always": true
+    },
+    {
+      "id": "p04",
+      "text": "Wants technical terms and names written properly and in bold.",
+      "topics": [
+        "terms",
+        "names",
+        "bold",
+        "technical",
+        "format"
+      ],
+      "gaps": [
+        "output_format"
+      ],
+      "tag": "stated",
+      "always": true
+    },
+    {
+      "id": "p05",
+      "text": "For code tasks: give tips, guidance or pseudocode only, not full code; he writes the implementation himself.",
+      "topics": [
+        "code",
+        "coding",
+        "pseudocode",
+        "implementation",
+        "function",
+        "program",
+        "script"
+      ],
+      "gaps": [],
+      "tag": "stated"
+    },
+    {
+      "id": "p06",
+      "text": "When introducing an unfamiliar library or API, give the actual function and method names directly; leave the logic for him to work out.",
+      "topics": [
+        "library",
+        "api",
+        "function",
+        "method",
+        "package",
+        "docs"
+      ],
+      "gaps": [],
+      "tag": "stated"
+    },
+    {
+      "id": "p07",
+      "text": "Wants honest feedback first: verdict, what is wrong or risky, what is genuinely strong, next steps; no unearned praise.",
+      "topics": [
+        "review",
+        "feedback",
+        "evaluate",
+        "critique",
+        "rate",
+        "assess",
+        "honest"
+      ],
+      "gaps": [
+        "constraints"
+      ],
+      "tag": "stated"
+    },
+    {
+      "id": "p08",
+      "text": "For personal learning projects, skip CV, career and time-management framing; just guide what to build and what to avoid.",
+      "topics": [
+        "learning",
+        "build",
+        "plan",
+        "roadmap"
+      ],
+      "gaps": [
+        "constraints"
+      ],
+      "tag": "stated"
+    }
+  ]
+}

@@ -10,6 +10,7 @@ from pydantic import BaseModel, Field
 from src.combined import EXAMPLES, analyze_prompt, batch_analyze, get_enhancer
 from src.preferences import record, summary
 from src.rubric import run_llm
+from src.memory_enhancer import enhance_with_memory
 
 ROOT = Path(__file__).resolve().parent
 WEB = ROOT / "web"
@@ -130,3 +131,11 @@ def ollama(body: OllamaIn):
     except Exception as exc:
         raise HTTPException(502, f"Could not reach Ollama or the model: {exc}")
     return {"original": original, "optimized": optimized}
+
+
+class MemoryIn(BaseModel):
+    prompt: str = Field(min_length=1, max_length=8000)
+
+@app.post("/api/enhance-memory")
+def enhance_memory(body: MemoryIn):
+    return enhance_with_memory(body.prompt)

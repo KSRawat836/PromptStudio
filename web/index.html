@@ -95,7 +95,13 @@
           <button id="run" class="btn" type="button">
             Enhance prompt <span class="btn__arrow">→</span>
           </button>
+          <button id="run-memory" class="btn btn--ghost" type="button">Enhance with memory</button>
           <span id="run-status" class="hint hint--right"></span>
+        </div>
+        <div id="memory-box" hidden>
+          <h3 class="label-mono">memory-enhanced prompt</h3>
+          <pre id="memory-out" class="code"></pre>
+          <p id="memory-parts" class="hint"></p>
         </div>
         <p id="error" class="error" role="alert" hidden></p>
       </div>
@@ -143,7 +149,7 @@
       <!-- =========================================================== output -->
       <section class="output" aria-labelledby="output-title">
         <div class="output__head">
-          <h3 id="output-title" class="label-mono">04 — the merged prompt</h3>
+          <h3 id="output-title" class="label-mono">04 — the merged prompt (memory + llama3.1:8b)</h3>
           <div class="output__actions">
             <span id="gaps-closed" class="hint"></span>
             <button id="copy" class="btn btn--ghost" type="button">Copy</button>
@@ -173,7 +179,7 @@
 
         <div class="tabpanel" id="panel-neural" role="tabpanel" hidden>
           <pre id="out-neural" class="code"></pre>
-          <p class="hint">Neural engine only: template rewrite from detected task + gaps.</p>
+          <p class="hint">Neural engine only (old template rewrite, not used in the merged prompt).</p>
         </div>
 
         <div class="tabpanel" id="panel-versions" role="tabpanel" hidden>
@@ -201,7 +207,7 @@
 
           <article class="compare-card compare-card--new" id="card-merged">
             <header class="compare-card__head">
-              <h3>Merged</h3>
+              <h3>Merged (memory)</h3>
               <span class="compare-card__score compare-card__score--new" id="cmp-merged-score">–</span>
             </header>
             <pre class="code code--paper" id="cmp-merged-text"></pre>
@@ -244,11 +250,11 @@
     <!-- ============================================================ optional -->
     <details class="ollama">
       <summary class="label-mono">Optional — run both prompts on your local Ollama model</summary>
-      <p class="hint">Needs Ollama running and the model pulled (<code>ollama pull llama3.2</code>). Nothing leaves your machine.</p>
+      <p class="hint">Needs Ollama running and the model pulled (<code>ollama pull llama3.1:8b</code>). Nothing leaves your machine.</p>
       <div class="controls">
         <label class="field">
           <span>Model</span>
-          <input id="ollama-model" value="llama3.2" spellcheck="false">
+          <input id="ollama-model" value="llama3.1:8b" spellcheck="false">
         </label>
         <label class="field field--wide">
           <span>URL</span>

@@ -16,3 +16,5 @@ dependencies = [
     "langchain-ollama>=1.1.0",
     "pytest",
 ]
+[tool.pytest.ini_options]
+pythonpath = ["."]
