@@ -1,0 +1,947 @@
+text,task,missing_context,missing_audience,missing_constraints,missing_output_format,missing_purpose,source,has_input,gold_context,gold_audience,gold_constraints,gold_output_format,gold_purpose,gold_task
+What is the meaning of the modulo operator in python?,explain,1,1,1,1,1,real,0,,,,,,
+Generate an array in Python of size 10 filled with Random numbers between 1 to 100.,generate,1,1,1,1,1,real,0,,,,,,
+"Using a REST API, write a code to retrieve the current temperature in New York City.",generate,1,1,1,1,1,real,0,,,,,,
+"Build a function to convert an adjacency matrix into an adjacency list.
+
+Input:
+A = 
+[[0, 1, 0, 0], 
+ [1, 0, 1, 1], 
+ [0, 1, 0, 0], 
+ [0, 1, 0, 0]]",generate,0,1,1,1,1,real,1,,,,,,
+"Create a method to find all valid IP addresses that can be formed using a given string.
+
+Input:
+string = ""25525511135""",generate,0,1,1,1,1,real,1,,,,,,
+How can we create a class in C++ to represent a point on a 2D plane?,explain,1,1,1,1,1,real,0,,,,,,
+Create a SQL query to find all the flights departing from city X that are operated by carrier Y.,generate,1,1,1,1,1,real,0,,,,,,
+"Debug the given SQL query.
+
+Input:
+SELECT Name, COUNT(*) 
+FROM Employees
+GROUP BY Name",debug,0,1,1,1,1,real,1,,,,,,
+"Design a query in PostgreSQL to print the minimum and maximum of a given field.
+
+Input:
+Table name: Sales
+Field name: Price",generate,0,1,1,0,1,real,1,,,,,,
+"Modify the following MySQL query to order the results in ascending order
+
+Input:
+SELECT * FROM product;",modify,0,1,1,1,1,real,1,,,,,,
+"Generate a function ""capitalize"" in JavaScript to capitalize the first letter of every word",generate,1,1,1,1,1,real,0,,,,,,
+Create an HTML page with a title and a heading.,generate,1,1,1,1,1,real,0,,,,,,
+"You need to create a function that takes a character as input and prints out all words from a given dictionary that start with the given character.
+
+Input:
+dictionary = [""apple"", ""ball"", ""cat"", ""dog""]
+character = 'd'",generate,0,1,1,0,1,real,1,,,,,,
+"Using CSS, develop a style in which text appears bright when hovered over.",generate,1,1,1,1,1,real,0,,,,,,
+"Write a code to find the maximum length of the longest consecutive increasing subsequence in the given array.
+
+Input:
+arr = [2, 3, 1, 10, 5, 6, 8, 7]",generate,0,1,1,1,1,real,1,,,,,,
+Create a SQL query that gets the list of names of all employees who work at the company 'ABC'.,generate,1,1,1,1,1,real,0,,,,,,
+"Create an object that holds 3 attributes, each with its own value.",generate,1,1,1,1,1,real,0,,,,,,
+"Create a function which takes a set of numbers as argument and returns a dictionary containing the frequency of each number.
+
+Input:
+my_set = {1, 2, 2, 3, 4, 5, 6}",generate,0,1,1,0,1,real,1,,,,,,
+Write a function in Python to get the IPv6 address of a given domain name.,generate,1,1,1,1,1,real,0,,,,,,
+Program a function to remove all the even numbers from an array,generate,1,1,1,1,1,real,0,,,,,,
+Design a SQL query to find the average age of your group's members,generate,1,1,1,1,1,real,0,,,,,,
+"Update the code to create a class named Person that contains two instance attributes-name and age.
+
+Input:
+class Person():
+    # TODO: add name and age instance attributes",modify,0,1,1,1,1,real,1,,,,,,
+"Identify the bugs in the following python code and fix them.
+
+Input:
+def multiply_dicts(d1, d2):
+    for key in d1:
+        d1[key] = d2[d1[key]]",explain,0,1,1,1,1,real,1,,,,,,
+Create an object of class 'Car' with attributes 'color' and 'speed'.,generate,1,1,1,1,1,real,0,,,,,,
+"Edit the code below to calculate minimum of 3 numbers.
+
+Input:
+def min(a, b):
+    if a < b:
+        return a
+    else:
+        return b",modify,0,1,1,1,1,real,1,,,,,,
+"Write a python function that takes two strings as an argument and returns the True if they are anagrams of each other, else False.
+
+Input:
+""rat"" and ""tar""",generate,0,1,1,0,1,real,1,,,,,,
+Write an HTML code snippet to create two check boxes with labels “yes” and “no”.,generate,1,1,1,1,1,real,0,,,,,,
+Create an HTML document with a table containing book information.,generate,1,1,1,1,1,real,0,,,,,,
+"Create a SQL query to get the total count of the employees in the team that have the job title of ""software engineer"".
+
+Input:
+Table: Employees 
+Columns: id (int), name (string), job_title (string), team (string)",generate,0,1,1,1,1,real,1,,,,,,
+Write a SQL command to count the number of rows from a table ‘Orders’.,generate,1,1,1,1,1,real,0,,,,,,
+"Write an algorithm in MIPS assembly language to determine if a given character is an uppercase letter or not.
+
+Input:
+Character: ‘A’",generate,0,1,1,1,1,real,1,,,,,,
+"Write a Java program to find the common elements between two arrays.
+
+Input:
+int[] arr1 = {1, 2, 3, 4, 5}
+int[] arr2 = {2, 5, 6, 7}",generate,0,1,1,1,1,real,1,,,,,,
+Create a program that reads a list of integers and returns the highest prime number in the list.,generate,1,1,1,0,1,real,0,,,,,,
+"Find all the prime factors of a given integer.
+
+Input:
+100",generate,0,1,1,1,1,real,1,,,,,,
+How would you write a for loop to iterate over an array of integers in Bash?,explain,1,1,1,1,1,real,0,,,,,,
+"Use the given string to find the number of occurrences of each letter.
+
+Input:
+Hello World",generate,0,1,1,1,1,real,1,,,,,,
+"Use Python to write a code that displays a multiplication table of a given number.
+
+Input:
+8",generate,0,1,1,1,1,real,1,,,,,,
+"Rewrite the following JavaScript function to be more concise.
+
+Input:
+function findMax(nums) {
+  let currentMax = 0;
+  for (let i = 0; i < nums.length; i++) {
+    if (nums[i] > currentMax) currentMax = nums[i];
+  }
+  ret",modify,0,1,1,1,1,real,1,,,,,,
+"Rewrite the following JavaScript code to use arrow functions instead of regular functions.
+
+Input:
+function sum(a, b) {
+    return a + b;
+}",modify,0,1,1,1,1,real,1,,,,,,
+"Enhance the following code to find the average of all the even numbers in the array:
+
+Input:
+my_array = [1,2,3,4,5,6]",modify,0,1,1,1,1,real,1,,,,,,
+"Create a Ruby program that takes a number input from the user and creates a loop that prints out each number from 1 to the input number.
+
+Input:
+8",generate,0,1,1,0,1,real,1,,,,,,
+"Summarize the given code
+
+Input:
+def sumOfTwo(a, b):
+    """"""Returns the sum of two integers.""""""
+    c = a + b
+    return c",explain,0,1,1,1,1,real,1,,,,,,
+Create a JavaScript function to check if an integer n is a perfect square.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a R program to print the first 5 rows of a given dataset
+
+Input:
+“data.csv”",generate,0,1,1,0,1,real,1,,,,,,
+"Detect if a particular character is included in a string or not.
+
+Input:
+string = ""Hello World!""
+character = '!'",explain,0,1,1,1,1,real,1,,,,,,
+"Produce a Java program that converts miles to kilometers.
+
+Input:
+Miles: 10",generate,0,1,1,1,1,real,1,,,,,,
+"Display the results from a MySQL query in HTML table format.
+
+Input:
+MySQL query: SELECT * FROM employees WHERE name LIKE '%john%'",generate,0,1,1,0,1,real,1,,,,,,
+"Write a function in Java to delete all numbers from an array which are divisible by three.
+
+Input:
+[1, 2, 3, 4, 5, 6, 7, 8, 9]",generate,0,1,1,1,1,real,1,,,,,,
+"Develop a JavaScript code snippet to find the maximum and minimum numbers in an array.
+
+Input:
+nums = [2, 5, 8, 9, 10]",generate,0,1,1,1,1,real,1,,,,,,
+Write a regex pattern to match the strings that contain only alphabetic characters.,generate,1,1,1,1,1,real,0,,,,,,
+"You need to reverse the following array using JavaScript.
+
+Input:
+[1,3,5,7]",generate,0,1,1,1,1,real,1,,,,,,
+"Using any programming language, write a program which takes a number as an input and outputs the first two prime numbers after it.
+
+Input:
+7",generate,0,1,1,0,1,real,1,,,,,,
+"Write a C++ code snippet to search for a given value (45) in an array.
+
+Input:
+arr = [12, 4, 17, 6, 21, 45, 33]",generate,0,1,1,1,1,real,1,,,,,,
+"Create an SQL query to get the names and ages of all employees that are under 25 and have a job title of ""Software Engineer"".
+
+Input:
+Table: Employees
+Columns: id (int), name (string), age (int), job_title (string)",generate,0,1,0,1,1,real,1,,,,,,
+"How many times will the following loop be executed?
+
+for i in range(5):
+    print('Hello')",generate,1,1,1,0,1,real,0,,,,,,
+Create a basic login form in HTML.,generate,1,1,1,1,1,real,0,,,,,,
+Suggest a way to add the first 10 natural numbers in C++.,explain,1,1,1,1,1,real,0,,,,,,
+Write a CSS rule to add a shadow effect of 3px to a div.,generate,1,1,1,1,1,real,0,,,,,,
+"Change the following linked list into an array.
+
+Input:
+Linked list: 1->3->5->7->9",modify,0,1,1,1,1,real,1,,,,,,
+"Create a function to check which HEX color can be generated from the given RGB value.
+
+Input:
+rgb: 253, 199, 1",generate,0,1,1,1,1,real,1,,,,,,
+"Write a function that calculates the average of all the numbers in a given array.
+
+Input:
+arr = [2, 6, 21, 14, 8]",generate,0,1,1,1,1,real,1,,,,,,
+Create a string parameter with a default value in golang.,generate,1,1,1,1,1,real,0,,,,,,
+"Find the average of five numbers.
+
+Input:
+11, 15, 20, 7, 19",generate,0,1,1,1,1,real,1,,,,,,
+"Compare two Python lists having integers and write a function to output the differences
+
+Input:
+list_a = [1, 2, 3]
+list_b = [2, 3, 4]",explain,0,1,1,0,1,real,1,,,,,,
+"Write a function to count the number of times a given character is found in an input string.
+
+Input:
+""Hello World"" and ""l""",generate,0,1,1,1,1,real,1,,,,,,
+Find the nth Fibonacci number in a given range.,generate,1,1,1,1,1,real,0,,,,,,
+"Change the Python code to find the occurrences of an item in a list
+
+Input:
+def count(list_of_items, item): 
+    return len(list_of_items)",modify,0,1,1,1,1,real,1,,,,,,
+Create an HTML form to submit a feedback,generate,1,1,1,1,0,real,0,,,,,,
+"Write a function in Python that takes a list and returns the one with all negative numbers sorted in ascending order.
+
+Input:
+[3, -4, 1, -2]",generate,0,1,1,0,1,real,1,,,,,,
+How can you create a dictionary in Python with 3 key-value pairs?,explain,1,1,1,1,1,real,0,,,,,,
+"Sum up the digits in the given integer.
+
+Input:
+12345",generate,0,1,1,1,1,real,1,,,,,,
+"Write a code snippet to print out each item in a given array.
+
+Input:
+[7, 4, 10, 3]",generate,0,1,1,0,1,real,1,,,,,,
+Create a loop in Python that counts down from 10 to 0.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a SQL query to calculate the total cost of a given product.
+
+Input:
+product_id: 123
+price: 100.50
+quantity: 10",generate,0,1,1,1,1,real,1,,,,,,
+Write a code snipplet that computes the sum of numbers between 1 and 100.,generate,1,1,1,1,1,real,0,,,,,,
+Construct an array of objects in JavaScript to represent a list of users.,generate,1,1,1,1,1,real,0,,,,,,
+"Create a JavaScript object with the keys ""name"", ""age"", and ""location"".",generate,1,1,1,1,1,real,0,,,,,,
+Create a React application with a registration form.,generate,1,1,1,1,1,real,0,,,,,,
+Write a SQL query to retrieve the highest paid employee.,generate,1,1,1,1,1,real,0,,,,,,
+Write an algorithm in pseudocode to reverse the order of numbers in a given array.,generate,1,1,1,1,1,real,0,,,,,,
+Suggest a code to create an empty list.,explain,1,1,1,1,1,real,0,,,,,,
+Generate a random boolean value using JavaScript.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a class in Python for representing a rectangle. This class should store the length and width of the rectangle, and be able to compute its area.",generate,1,1,1,1,1,real,0,,,,,,
+Create a function to append a new element to a list.,generate,1,1,1,1,1,real,0,,,,,,
+"Construct a SQL query to calculate the number of employees in the company who earn wages greater than 50000 USD.
+
+Input:
+Table Name: employees
+Columns: emp_id (int), emp_name (varchar), salary (int)",generate,0,1,1,1,1,real,1,,,,,,
+"You need to write a function to find the index of a value in an array
+
+Input:
+[1, 2, 3, 4], 3",generate,0,1,1,1,1,real,1,,,,,,
+Create a function to calculate the area of a given circle.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a CSS selector to select the element with class ""main-content"".",generate,1,1,1,1,1,real,0,,,,,,
+Write a code in Go that checks if a number is prime or not.,generate,1,1,1,1,1,real,0,,,,,,
+"Take two numbers as input and calculate the sum of them using a Java program.
+
+Input:
+x = 3
+y = 4",generate,0,1,1,0,1,real,1,,,,,,
+"Given two integers, implement a function in C to swap their values.
+
+Input:
+int a = 3
+int b = 5",generate,0,1,1,1,1,real,1,,,,,,
+Use JavaScript to find the area of a circle with a radius of 7.,generate,1,1,1,1,1,real,0,,,,,,
+Create a class in Python named 'Car' and implement a method that shows the current speed of the car.,generate,1,1,1,1,1,real,0,,,,,,
+Create a HTML page with a form that takes user input and performs some action when the user clicks the submit button.,generate,1,1,1,0,1,real,0,,,,,,
+Explain the difference between String comparison operators == and === in JavaScript.,explain,1,1,1,0,1,real,0,,,,,,
+"Edit the following HTML code to include a JavaScript alert that appears when a user clicks the button.
+
+Input:
+<button>Click Me!</button>",modify,0,1,1,1,1,real,1,,,,,,
+"Using HTML and JavaScript, implement a drag and drop feature.",generate,1,1,1,1,1,real,0,,,,,,
+Create a new C++ class with a constructor and destructor.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a JavaScript program to compute the difference between two dates in days.
+
+Input:
+Two dates- ""2021/07/26"" and ""2022/06/01""",generate,0,1,1,1,1,real,1,,,,,,
+"Create a function that removes all the repeated elements from a list.
+
+Input:
+lst = [3, 5, 1, 3, 7, 5]",generate,0,1,1,1,1,real,1,,,,,,
+Construct a C# method that calculates the area of a rectangle.,generate,1,1,1,1,1,real,0,,,,,,
+"Design a program in Python for searching for a given item in a list.
+
+Input:
+list_items = ['apple', 'banana', 'cake', 'orange']
+item_to_search = 'cake'",generate,0,1,1,1,1,real,1,,,,,,
+Implement a SQL query to find the top 5 highest paid employees.,generate,1,1,1,1,1,real,0,,,,,,
+Generate an array of random integers between 1 and 50 inclusive.,generate,1,1,1,1,1,real,0,,,,,,
+"Find a way to generate all the unique permutations for a given string.
+
+Input:
+s = 'ABC'",generate,0,1,1,1,1,real,1,,,,,,
+"Create a program to apply upper case to a given string.
+
+Input:
+String = ""welcome to The world Of gEEks""",generate,0,1,1,1,1,real,1,,,,,,
+Write a HTML structure with a form that includes ``name`` and ``email`` fields.,generate,1,1,1,1,1,real,0,,,,,,
+Create a Python class for circles with radius and color as its properties.,generate,1,1,1,1,1,real,0,,,,,,
+"How many elements are in list1 after executing the following Python code?
+
+Input:
+list1 = [1, 2, 3]
+list2 = [4, 5, 6]
+list1.extend(list2)",generate,0,1,1,1,1,real,1,,,,,,
+"Design a React component that builds a navigation menu from the given input.
+
+Input:
+{
+  ""Home"": ""/"",
+  ""About"": ""/about"",
+  ""Product"": ""/product""
+}",generate,0,1,1,1,1,real,1,,,,,,
+"Given 3 lists a, b, and c, write a Python code to calculate the dot product of a and b and store the result in c.
+
+Input:
+a = [3, 4, 5] 
+b = [6, 7, 8]
+c = []",generate,0,1,1,1,1,real,1,,,,,,
+"Develop a C# program that prints out the number of occurrences of a string in a given text
+
+Input:
+string text = ""Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad ",generate,0,1,1,0,1,real,1,,,,,,
+"Create a new div element and add it to the DOM with id ""main-container"".",generate,1,1,1,1,1,real,0,,,,,,
+"You are given two strings, find the minimum number of edits required to make them equal.",generate,1,1,1,1,1,real,0,,,,,,
+"Determine if all the elements in a list are unique.
+
+Input:
+[3,4,5,5,6]",explain,0,1,1,1,1,real,1,,,,,,
+Create a bash script to print the name of the directory the script was started from.,generate,1,1,1,0,1,real,0,,,,,,
+Write a function which takes a list of integers and returns an integer which is the product of all the integers in the list.,generate,1,1,1,0,1,real,0,,,,,,
+"Create a text classification model using Scikit-learn to classify a message with either ""positive"" or ""negative"" sentiment.",generate,1,1,1,1,1,real,0,,,,,,
+Create an HTML page with two columns and a tabular structure showing the employee salaries.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a java program to count the number of characters in a sentence without using a loop.
+
+Input:
+sentence = ""This is a simple sentence""",generate,0,1,0,1,1,real,1,,,,,,
+Concisely explain in one sentence what a class is in object-oriented programming.,generate,1,1,1,1,1,real,0,,,,,,
+Create a class Employee with constructor to initialize the instance variables _name and _age,generate,1,1,1,1,1,real,0,,,,,,
+"Convert a given string in the form of a camelCase notation to snake_case notation
+
+Input:
+camelCaseString",convert,0,1,1,0,1,real,1,,,,,,
+"Convert the following while loop into a for loop.
+
+Input:
+i = 0
+while i < 10:
+  print(i)
+  i += 1",convert,0,1,1,1,1,real,1,,,,,,
+"Create an SQL query to find the id of the customer whose name is ""John Doe"".",generate,1,1,1,1,1,real,0,,,,,,
+"Write a code to establish a connection between your server and a remote database.
+
+Input:
+Server host: 127.0.0.1
+Database Name: my_db
+Username: root
+Password: pw123",generate,0,1,1,1,1,real,1,,,,,,
+Create a stored procedure in SQL to insert a new entry into a 'products' table.,generate,1,1,1,1,1,real,0,,,,,,
+Formulate an SQL query for finding the students who have scored over 80% in the test.,generate,1,1,1,1,1,real,0,,,,,,
+Write a function to determine if a given number is prime and returns true or false.,generate,1,1,1,0,1,real,0,,,,,,
+Write a function to find the highest prime number that can be divided by a given number.,generate,1,1,1,1,1,real,0,,,,,,
+"Convert the list of numbers below to a numpy array.
+
+Input:
+[2, 4, 6, 8, 10]",convert,0,1,1,1,1,real,1,,,,,,
+"Code an assembly language program to calculate the sum of series 1 + 3 + 5 +.....+ (2*n-1).
+
+Input:
+n = 6",generate,0,1,1,1,1,real,1,,,,,,
+"Determine if the given input string is a valid C++ identifier or not.
+
+Input:
+stringInput = ""my_age""",explain,0,1,1,1,1,real,1,,,,,,
+"Create a function that takes a list of strings and returns a new list of strings with the first letter of each string as capital.
+
+Input:
+names = [""mary"", ""john"", ""joseph""]",generate,0,1,1,0,1,real,1,,,,,,
+What is the purpose of the SQL HAVING clause?,explain,1,1,1,1,1,real,0,,,,,,
+"Make an algorithm to rotate a matrix by 90 degrees.
+
+Input:
+[[1,2,3], 
+[4,5,6], 
+[7,8,9]]",modify,0,1,1,1,1,real,1,,,,,,
+Create a class in Java and define two float variables and two float methods.,generate,1,1,1,1,1,real,0,,,,,,
+"Given an array with negative and positive numbers, create a function to find the smallest positive number inside the array.
+
+Input:
+int[] array = {-3, -2, -1, 1, 2, 3, 4};",generate,0,1,1,1,1,real,1,,,,,,
+Write an SQL query for finding the average salary of employees in a table whose age is greater than 25.,generate,1,1,1,0,1,real,0,,,,,,
+Create a method in Java for encrypting a string using the Advanced Encryption Standard (AES).,generate,1,1,1,1,1,real,0,,,,,,
+"Create a CSS selector to select all divs on the page with IDs beginning with ""heading_"".",generate,1,1,1,1,1,real,0,,,,,,
+Design a function with two inputs that returns the maximum of the two.,generate,1,1,1,0,1,real,0,,,,,,
+"Develop a program to count the number of items of a given list
+
+Input:
+list = [43, 87, 21, 65]",generate,0,1,1,1,1,real,1,,,,,,
+How many lines of code are required to generate a Fibonacci sequence up to the n-th number?,generate,1,1,1,1,1,real,0,,,,,,
+"Classify the given sentence according to the Syntactic parse tree and label each part of the sentence.
+
+Input:
+I bought a car yesterday.",explain,0,1,1,1,1,real,1,,,,,,
+"Write an SQL query to calculate the sum of the values in ""quantity"" field for all entries in the ""products"" table.",generate,1,1,1,1,1,real,0,,,,,,
+"Write a JavaScript program to generate the following types of patterns of stars.
+
+Input:
+*
+**
+***
+****
+*****",generate,0,1,1,1,1,real,1,,,,,,
+"How would you extend the following code to add the features ""undo"" and ""redo""?
+
+Input:
+def add_item(item, list):
+	list.append(item)",explain,0,1,1,1,1,real,1,,,,,,
+"Add a feature to the following code that prints the current date and time.
+
+Input:
+def hello_world():
+    print(""Hello world!"")",modify,0,1,1,0,1,real,1,,,,,,
+"Take input of a Python list and return its reversed version
+
+Input:
+list_in = [3,5,7,9]",generate,0,1,1,0,1,real,1,,,,,,
+"Modify the following Python program to contain an input.
+
+Input:
+num1 = 10
+num2 = 20
+sum = num1 + num2
+
+print(""The sum of two numbers is"",sum)",modify,0,1,1,1,1,real,1,,,,,,
+"Implement a python class named 'Temperature' that ranks a temperature value as cold, warm, or hot given a threshold value of 30.",generate,1,1,1,1,1,real,0,,,,,,
+Create an algorithm in pseudocode to find the maximum value in an array.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a Python function to convert a given Unix timestamp to a readable format like ""day, month, date, hours:minutes:seconds, year"".",generate,1,1,1,1,1,real,0,,,,,,
+"What should the following code print out?
+
+Input:
+def f(n):
+    if n == 0:
+        return 0
+    else:
+        return n + f(n-1)
+
+print(f(5))",generate,0,1,1,0,1,real,1,,,,,,
+"Write a Python method to determine if a string contains all unique characters.
+
+Input:
+string variable: str =“Im so excited to learn GPT”",generate,0,1,1,1,1,real,1,,,,,,
+"You need to sort the given array in descending order.
+
+Input:
+array = [23, 16, 11, 45, 32]",generate,0,1,1,1,1,real,1,,,,,,
+Create a GraphQL API to serve data from a database in Python.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a CSS rule to center a container with class ""main"".",generate,1,1,1,1,1,real,0,,,,,,
+"Place the missing parenthesis in the given algorithm.
+
+Input:
+for i = 1 to n 
+  if (A[i] == x)
+     start = i;
+     end = i + k – 1;",generate,0,1,1,1,1,real,1,,,,,,
+Create a SQL query to get the names of all the customers who have purchased a product from a specific category.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a Python code to search for a given keyword in a dictionary.
+
+Input:
+dictionary = {
+    “Car”: “A vehicle with four wheels”,
+    “Laptop”: “A computer for personal use”,
+    “Game”: “An activity for entertainment”
+    }",generate,0,1,1,1,1,real,1,,,,,,
+Create a function to search a given string for the first vowel.,generate,1,1,1,1,1,real,0,,,,,,
+Write a basic HTML structure with two navigation links,generate,1,1,1,1,1,real,0,,,,,,
+"Generate Python code to retrieve a list of tuples in the given string.
+
+Input:
+String: ""[('test1',1), ('test2',2)]""",generate,0,1,1,1,1,real,1,,,,,,
+"Edit the following HTML code to add the class ""highlighted"" to the paragraph.
+
+Input:
+<p>This is a test paragraph</p>",modify,0,1,1,1,1,real,1,,,,,,
+"Write a function in Python that takes a number, x, and returns True if the number is even or False if the number is odd.",generate,1,1,1,0,1,real,0,,,,,,
+"Complete the program by filling in the missing code to call the appropriate function
+
+Input:
+def search(items, item): 
+    for ____ in ____: 
+    if ____ == ____:
+        found = ____ 
+    if ____: 
+        return found 
+    else: 
+        ret",modify,0,1,1,1,1,real,1,,,,,,
+Describe how multithreading works in Java.,explain,1,1,1,1,1,real,0,,,,,,
+Write a Java program to find the length of a string without using the length() method.,generate,1,1,0,1,1,real,0,,,,,,
+"Create a JavaScript function that takes in two arrays of numbers, and returns an array containing only the numbers that appear in both arrays.
+
+Input:
+arr1 = [1, 2, 3, 4, 5]; 
+arr2 = [3, 4, 5, 6, 7]",generate,0,1,1,0,1,real,1,,,,,,
+Write a SQL query to find the highest salary of a employee in the salary table?,generate,1,1,1,1,1,real,0,,,,,,
+Generate PHP code to validate a username and password.,generate,1,1,1,1,1,real,0,,,,,,
+"What is the JavaScript syntax for declaring a variable with the value of ""hello""?",explain,1,1,1,1,1,real,0,,,,,,
+"Create a class in Java with private variables, getter and setter method, and constructor.",generate,1,1,1,1,1,real,0,,,,,,
+Create a web page with a table of 4 columns and a submit button to submit the table data.,generate,1,1,1,1,0,real,0,,,,,,
+"Write an SQL query to select the rows which have ""Sales"" in the Department column.",generate,1,1,1,1,1,real,0,,,,,,
+"Construct a loop to output all the elements from a list.
+
+Input:
+['a', 'b', 'c', 'd']",generate,0,1,1,0,1,real,1,,,,,,
+Implement a method to check if a given string has all unique characters.,generate,1,1,1,1,1,real,0,,,,,,
+"Create a for loop to iterate through a given list and print the list elements.
+
+Input:
+list_items = [2, 3, 4, 5, 6, 7, 8]",generate,0,1,1,0,1,real,1,,,,,,
+"Create a C# event handler that is triggered when a button is clicked, and prints the text ""Button clicked!""",generate,1,1,1,0,1,real,0,,,,,,
+"Compare 2 databases and update non matching information from database A to database B using SQL.
+
+Input:
+Table A: 
+
+| name | age | 
+|------|-----|
+| John | 20  | 
+| Joe  | 25  | 
+
+Table B:
+
+| name | age |
+|------|-----|
+| John | 25  |",explain,0,1,1,1,1,real,1,,,,,,
+"Take the following pandas DataFrame, and convert it to a NumPy array.
+
+Input:
+import pandas as pd
+
+df = pd.DataFrame([[1,2,3], [4,5,6], [7,8,9]])",generate,0,1,1,1,1,real,1,,,,,,
+"Identify the data type (int, string, list, etc.) of the following expression in Python
+
+Input:
+""hello world""",explain,0,1,1,1,1,real,1,,,,,,
+Create a function that takes a string as input and returns a copy of the string with all punctuation marks removed,generate,1,1,1,0,1,real,0,,,,,,
+Implement a stack data structure using linked lists.,generate,1,1,1,1,1,real,0,,,,,,
+"Replace the commented out code with a single line of code that calcultes the product of all elements in the array.
+
+Input:
+let my_array = [4, 5, 6];
+// let product = 1;
+// for (let i = 0; i < my_array.length; i ++ ){
+//     product *= my_array[i];
+// }",modify,0,1,1,1,1,real,1,,,,,,
+"You will be given a list of numbers as input. Write a program to remove the duplicates and return only the distinct values.
+
+Input:
+[1, 1, 2, 3, 4, 4, 5]",generate,0,1,1,0,1,real,1,,,,,,
+"Use CSS to create a box containing some text with a light green background, black text, and a white border.",generate,1,1,1,1,1,real,0,,,,,,
+"Write code to print out all the even numbers from a given list of numbers.
+
+Input:
+my_list = [1, 2, 3, 4, 5, 6, 7, 8, 9]",generate,0,1,1,0,1,real,1,,,,,,
+"Generate a code snippet to calculate the sum of an array
+
+Input:
+arr = [1, 23, 4, 3, 5]",generate,0,1,1,1,1,real,1,,,,,,
+"Design a function in Javascript to filter out the values of an array that are greater than 10.
+
+Input:
+[2, 10, 11, 19, 3, 4]",generate,0,1,1,1,1,real,1,,,,,,
+"Construct a JavaScript program to find the maximum element in the following array.
+
+Input:
+[12,3,4,1,26,7]",generate,0,1,1,1,1,real,1,,,,,,
+"In Ruby, how would you write a program that prints out all the prime numbers between 0 and 50?",explain,1,1,1,0,1,real,0,,,,,,
+"Utilizing the C language, write pseudo code for performing a binary search in an array.",generate,1,1,1,1,1,real,0,,,,,,
+"Create a script to find the most and least frequent words in a given text
+
+Input:
+Text: This is a sample text with a few words that should be counted and analyzed.",generate,0,1,1,1,1,real,1,,,,,,
+Write a regex to validate a phone number with the format XXX-XXX-XXXX.,generate,1,1,1,1,1,real,0,,,,,,
+Write a React component that is a simple form with two input fields (name and email).,generate,1,1,1,1,1,real,0,,,,,,
+Construct a Linked List class.,generate,1,1,1,1,1,real,0,,,,,,
+"Parse and convert a string containing a valid JSON to a Python dictionary.
+
+Input:
+string = '{ ""a"": 1, ""b"": 2, ""c"": 3 }'",generate,0,1,1,1,1,real,1,,,,,,
+Write code using the NumPy random library to simulate the rolling of two fair six-sided dice.,generate,1,1,1,1,1,real,0,,,,,,
+"Write a JavaScript code to count the number of occurrences of an input string in a text string.
+
+Input:
+str1 = ""My name is Mary and my friend's name is Sarah""
+str2 = ""name""",generate,0,1,1,1,1,real,1,,,,,,
+"Write code to solve this DP(Dynamic Programming) problem from LeetCode.
+
+Input:
+You are given coins of different denominations and a total amount of money. Write a function to compute the fewest number of coins that you need to ma",generate,0,1,1,1,1,real,1,,,,,,
+Create a SQL query to compute the average salary of the employees.,generate,1,1,1,1,1,real,0,,,,,,
+"Find the length of the string in the given input.
+
+Input:
+string = ""Hello World""",generate,0,1,1,1,1,real,1,,,,,,
+"Write a SQL query which returns the top 10 most popular products in the following ""products"" table.",generate,1,1,1,0,1,real,0,,,,,,
+"Rearrange the following code so that it will execute in order.
+
+Input:
+print(4) 
+print(2)
+print(1)",modify,0,1,1,1,1,real,1,,,,,,
+"Generate an HTML form with three fields ""username"", ""password"" and ""confirm password"".",generate,1,1,1,1,1,real,0,,,,,,
+"Concatenate two lists in Python (using an appropriate method).
+
+Input:
+list1 = [1,2,3,4]
+list2 = [5,6,7,8]",generate,0,1,1,1,1,real,1,,,,,,
+"Write the code to add a key-value pair to an existing dictionary in JavaScript.
+
+Input:
+myDictionary = {
+ ""name"": ""John"",
+ ""age"" : 24
+}",generate,0,1,1,1,1,real,1,,,,,,
+"Given an array of numbers, calculate the average.
+
+Input:
+let arr=[5,7,8,9]",generate,0,1,1,1,1,real,1,,,,,,
+Create a loop in Python that prints the integers between 1 and 10 (including 1 and 10).,generate,1,1,1,0,1,real,0,,,,,,
+"Using Numpy, create an array of size 10 and fill it with random integer numbers between 0 and 9.",generate,1,1,1,1,1,real,0,,,,,,
+"Fill in the code to implement a for loop to get the sum of all the elements in a list.
+
+Input:
+my_list = [1, 2, 3, 4, 5]",modify,0,1,1,1,1,real,1,,,,,,
+"Write SQL query that create a table that contains three columns: an integer, a string and a boolean.
+
+Input:
+tablename = my_table",generate,0,1,1,1,1,real,1,,,,,,
+"Create a SQL query that returns the name, age and salary for all employees whose age is greater than 40.",generate,1,1,1,0,1,real,0,,,,,,
+How do you connect to a MySQL database in Python?,explain,1,1,1,1,1,real,0,,,,,,
+"Using ReactJS, develop a basic form component with two input fields, one for a Name and the other for Age.",generate,1,1,1,1,1,real,0,,,,,,
+Create an array of strings containing the names of your relatives,generate,1,1,1,1,1,real,0,,,,,,
+"Create a function that returns the last element of an array.
+
+Input:
+arr = [1, 3, 6, 7, 12]",generate,0,1,1,0,1,real,1,,,,,,
+What is the best way to check if a given input is an integer?,explain,1,1,1,1,1,real,0,,,,,,
+"Write a Python function that prints the frequencies of even and odd numbers in a given array.
+
+Input:
+[2, 5, 4, 6, 8, 10]",generate,0,1,1,0,1,real,1,,,,,,
+Write a function to check if an integer is a multiple of another integer.,generate,1,1,1,1,1,real,0,,,,,,
+"Implement a sorting algorithm in Python to arrange the given array in descending order.
+
+Input:
+[10, 80, 40, 20, 60]",generate,0,1,1,1,1,real,1,,,,,,
+"Construct a SQL command that selects a row from a table by its ID.
+
+Input:
+table name: Employee",generate,0,1,1,1,1,real,1,,,,,,
+"Print the textual representation of a given BST.
+
+Input:
+4
+   /   \
+  2     7
+ / \   / \
+1   3 6   9",generate,0,1,1,0,1,real,1,,,,,,
+"Insert a breakpoint just before the return statement.
+
+Input:
+def calculate_the_total(fruit_list):
+   total = 0
+   for item in fruit_list:
+      total += item
+   
+   return total",modify,0,1,1,0,1,real,1,,,,,,
+"Complete the following HTML template with appropriate tags:
+
+Input:
+<html>
+<head> 
+</head>
+<body>
+
+</body>
+</html>",modify,0,1,1,1,1,real,1,,,,,,
+Perform PCA on a dataset.,generate,1,1,1,1,1,real,0,,,,,,
+"Describe in one sentence what is wrong with the following Java code.
+
+Input:
+public class Main {
+    public static void main(String[] args) {
+        int y;
+        y = 10 + 5;
+        y -= 30;
+    }
+}",debug,0,1,1,1,1,real,1,,,,,,
+"Sort this array of dictionaries by the value of 'popularity' in descending order.
+
+Input:
+[
+  {
+    ""name"": ""Apple"",
+    ""popularity"": 5
+  },
+  {
+    ""name"": ""Orange"",
+    ""popularity"": 2
+  },
+  {
+    ""name"": ""Mango"",
+    ""popularity"": 3
+  ",generate,0,1,1,1,1,real,1,,,,,,
+Write a C++ program that prints the following pattern to the screen:,generate,1,1,1,0,1,real,0,,,,,,
+Write a Java program to print out the lyrics of the song “Mary Had a Little Lamb”.,generate,1,1,1,0,1,real,0,,,,,,
+Create an array of 5 integers.,generate,1,1,1,1,1,real,0,,,,,,
+"Convert this JSON object to a PHP associative array.
+
+Input:
+{
+    ""name"": ""John Smith"",
+    ""age"": 35,
+    ""address"": {
+        ""streetAddress"": ""21 2nd Street"",
+        ""city"": ""New York"",
+        ""state"": ""NY",convert,0,1,1,1,1,real,1,,,,,,
+"Create a CSS class called ""container"" which has a width of 960px and margin auto.",generate,1,1,1,1,1,real,0,,,,,,
+Implement an algorithm in Java to count the number of ones in a binary number,generate,1,1,1,1,1,real,0,,,,,,
+"Write a SQL query that orders the entries in the table ""tasks"" by their creation date.",generate,1,1,1,1,1,real,0,,,,,,
+"Find the count of words in the following string.
+
+Input:
+text = ""This is a sample text""",generate,0,1,1,1,1,real,1,,,,,,
+"Create an SQL query that finds the total number of customers in the ""Customers"" table.",generate,1,1,1,1,1,real,0,,,,,,
+"Construct an SQL statement to select the column names from a table.
+
+Input:
+table_name=""customers""",generate,0,1,1,1,1,real,1,,,,,,
+Write an HTML page which takes in user input and makes an AJAX request to a web server.,generate,1,1,1,1,1,real,0,,,,,,
+Write a PHP script to display the system environment variables.,generate,0,1,1,0,1,real,0,,,,,,
+"Generate a Python dictionary containing the squares of the numbers from 1 to n.
+
+Input:
+int n = 10;",generate,0,1,1,1,1,real,1,,,,,,
+"Create a C program that prints the number of times a character is present in a given string.
+
+Input:
+String: Antman
+Character: n",generate,0,1,1,0,1,real,1,,,,,,
+"Identify the operations used to calculate the sum of the given array of numbers.
+
+Input:
+Array: [2, 3, 8, 9]",explain,0,1,1,1,1,real,1,,,,,,
+"Create a JavaScript program which takes an array of dates and returns the average date.
+
+Input:
+[2018-01-01, 2018-01-05, 2018-01-10]",generate,0,1,1,0,1,real,1,,,,,,
+Construct an XPath expression to select the third element of an HTML list.,generate,1,1,1,1,1,real,0,,,,,,
+Create a function to decrypt an encrypted string.,generate,1,1,1,1,1,real,0,,,,,,
+"Create a new array after doubling the value of all numbers in the given array.
+
+Input:
+[1,3,5,2,7,9]",generate,0,1,1,1,1,real,1,,,,,,
+"Create a class in C++ to compare two dates.
+
+Input:
+First Date = 10/10/2020, Second Date = 10/11/2020",generate,0,1,1,1,1,real,1,,,,,,
+"Edit the following HTML to create a heading with the title ""Welcome"".
+
+Input:
+<h2>Hello World</h2>",modify,0,1,1,1,1,real,1,,,,,,
+Write a sample program that performs text classification,generate,1,1,1,1,1,real,0,,,,,,
+"Replace all the ``None`` in the following code to create a valid python statement.
+
+Input:
+def find_min(numbers):
+    min = None
+    for number in numbers:
+        if min is None:
+            min = number
+        elif number < min:
+         ",modify,0,1,1,1,1,real,1,,,,,,
+"Insert a new row in the table Inventory with itemname as ""keyboard"", quantity of 10, and price of 10.25.
+
+Input:
+Table structure:
+
+ Inventory 
+ 
+id | itemname | quantity | price |",modify,0,1,1,1,1,real,1,,,,,,
+Construct a shell script to find the sum of the given numbers.,generate,1,1,1,1,1,real,0,,,,,,
+Create a dictionary in Java containing employee information with their names as the key and salary as the values.,generate,1,1,1,1,1,real,0,,,,,,
+"Write an operation that adds all the numbers in a given list.
+
+Input:
+[32, 15, 45, 56, 16]",generate,0,1,1,1,1,real,1,,,,,,
+Create a JavaScript class that returns the area and circumference of a circle when given the radius.,generate,1,1,1,0,1,real,0,,,,,,
+"Replace the placeholder with a valid JavaScript expression
+
+Input:
+let x = <placeholder>;",modify,0,1,1,1,1,real,1,,,,,,
+"Insert a given element into the correct position of the list.
+
+Input:
+list = [1,3,4,5]
+element = 2",modify,0,1,1,1,1,real,1,,,,,,
+"Write a CSS code to give each element of a list the same width size.
+
+Input:
+<ul>
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li> 
+</ul>",generate,0,1,1,1,1,real,1,,,,,,
+"Insert an item into an array at a specific position.
+
+Input:
+arr = [1, 2, 3]
+item = 10
+position = 1",modify,0,1,1,1,1,real,1,,,,,,
+Construct a CSS class to set the font color of a paragraph to pink.,generate,1,1,1,1,1,real,0,,,,,,
+"Design a code to divide two integers without using division operator.
+
+Input:
+38, 4",generate,0,1,0,1,1,real,1,,,,,,
+"Write an SQL query that returns the records of the table that have a value larger than 5
+
+Input:
+TableA: id | name | type",generate,0,1,1,0,1,real,1,,,,,,
+"Construct an IPython code cell to display the content of a given pandas DataFrame.
+
+Input:
+DataFrame:
+Name      Age
+Alice      26
+Bob        32
+Carol      12",generate,0,1,1,0,1,real,1,,,,,,
+Write code to times the number entered by the user by 3.,generate,1,1,1,1,1,real,0,,,,,,
+"Re-write this algorithm in pseudo-code.
+
+Input:
+def checkEven(number): 
+	if(number % 2 == 0): 
+		return True
+	else: 
+		return False",generate,0,1,1,1,1,real,1,,,,,,
+"Change the following code so that it will still print the same output but with a better runtime complexity.
+
+Input:
+def find_duplicates(list):
+    duplicates = []
+    for i in range(len(list)):
+        current = list[i]
+        for j in range(len(list)):
+           ",modify,0,1,1,0,1,real,1,,,,,,
+"Design a function in Java that takes in a string and returns true if the string contains the letter ""a"" and false otherwise.",generate,1,1,1,0,1,real,0,,,,,,
+"Generate a dictionary with keys being the list elements and values being the list indexes.
+
+Input:
+mylist = ['a','b','c','d']",generate,0,1,1,1,1,real,1,,,,,,
+Create a SQL query to calculate the total cost of an order taking into account the quantity and unit cost of each item.,generate,1,1,1,1,1,real,0,,,,,,
+"Debug the following bash script to ensure it works as intended.
+
+Input:
+#!/bin/bash
+
+echo ""Show a list of running processes""
+ps",debug,0,1,1,1,1,real,1,,,,,,
+"Write an SQL query to return the most frequently used keyword from the table.
+
+Input:
+Table Name: ""Keywords""
+Column Name: ""keyword""",generate,0,1,1,0,1,real,1,,,,,,
+"Write a Bash script to check if the directory exists or not.
+
+Input:
+my_directory",generate,0,1,1,1,1,real,1,,,,,,
+Create a program to detect spam emails.,generate,1,1,1,1,1,real,0,,,,,,
+"Given a list of numbers and the length n, write a Python program to add the elements of all even indexed values to the corresponding odd indexed values.
+
+Input:
+my_list = [5, 10, 15, 20, 25]
+n = 5",generate,0,1,1,1,1,real,1,,,,,,
+Construct a helper function that prints the provided string twice.,generate,1,1,1,0,1,real,0,,,,,,
+"Transform the following Python function to a pseudo code.
+
+Input:
+def find_max(x):
+ max_val = -1
+ for i in x:
+ if i > max_val:
+ max_val = i
+ return max_val",convert,0,1,1,1,1,real,1,,,,,,
+"Add a simple login feature to a given website.
+
+Input:
+A given website with HTML and CSS content",modify,0,1,1,1,1,real,1,,,,,,
+"Apply a filter to the following array of objects so that the output contains only the elements that have a value greater than 5 and a type string.
+
+Input:
+[{type: 'string', value: 3}, {type: 'number', value: 4}, {type: 'number', value: 6}, {type: 'string', value: 8}]",generate,0,1,1,0,1,real,1,,,,,,
+Create a web page with HTML/CSS that consists of three circles of different colors and different sizes.,generate,1,1,1,1,1,real,0,,,,,,
+What is the time complexity of insertion sort algorithm in big O notation?,explain,1,1,0,1,1,real,0,,,,,,
+"Write a function to print a user's name and age from a given dictionary.
+
+Input:
+user_data = {'name':'John Doe',
+             'age': 24
+            }",generate,0,1,1,0,1,real,1,,,,,,
+"Write a JavaScript function to find all the even numbers from a given array of integers.
+
+Input:
+[3, 12, 17, 24, 4, 10]",generate,0,1,1,1,1,real,1,,,,,,
+How can we prevent memory leaks in Java?,explain,1,1,1,1,1,real,0,,,,,,
+"Create a MySQL table called ""orders"" with the following columns: ""Order_ID"", ""Costumer_Name"", ""Product_Name"", ""Quantity"".",generate,1,1,1,1,1,real,0,,,,,,
+"Create an HTML page that has an input field and a button. When the button is clicked, the text from the input field should be printed to the console.",generate,1,1,0,1,1,real,0,,,,,,
+Write a shell script that download and install the latest version of Python 3.,generate,1,1,1,1,1,real,0,,,,,,
+How do you convert a string to an integer in Python?,explain,1,1,1,1,1,real,0,,,,,,
+Write a function in C that takes a user's input as a string and checks whether the string contains only alphabets or not.,generate,1,1,1,0,1,real,0,,,,,,
+"Create a script for sorting the given array in decreasing order.
+
+Input:
+const array = [5, 10, 8, 6, 4, 9, 2]",generate,0,1,1,1,1,real,1,,,,,,
+Calculate the value of the following expression: 2 to the power of 5.,generate,1,1,1,1,1,real,0,,,,,,
+Construct a class that takes a string and capitalizes the first letter.,generate,1,1,1,1,1,real,0,,,,,,
+Create a program to generate the Pascal's triangle,generate,1,1,1,1,1,real,0,,,,,,
+Construct an SQL query to select the total number of employees in the table 'Employees'.,generate,1,1,1,1,1,real,0,,,,,,
+Construct a Node program to merge two arrays.,generate,1,1,1,1,1,real,0,,,,,,
+Design a REST API in Python that would return a list of customer information.,generate,1,1,1,0,1,real,0,,,,,,
+"Complete the JSON structure with correct syntax to store the following Film object.
+
+Input:
+Film
+- title: The Godfather
+- genre: Drama
+- year: 1972",modify,0,1,1,1,1,real,1,,,,,,

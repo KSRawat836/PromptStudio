@@ -1,0 +1,78 @@
+{
+  "test": {
+    "TF-IDF + LogReg": {
+      "task_acc": 0.9597826086956521,
+      "gap_macro_f1": 0.9947998593418946,
+      "gap_exact_match": 0.9635869565217391,
+      "per_label_f1": {
+        "context": 0.9913232104121475,
+        "audience": 0.9986305121884416,
+        "constraints": 0.9967069154774972,
+        "output_format": 0.9876106194690265,
+        "purpose": 0.9997280391623606
+      }
+    },
+    "BiLSTM + attention": {
+      "task_acc": 0.996195652173913,
+      "gap_macro_f1": 0.9965337620859067,
+      "gap_exact_match": 0.9755434782608695,
+      "per_label_f1": {
+        "context": 0.9929539295392954,
+        "audience": 0.9997259523157029,
+        "constraints": 0.9969771915361363,
+        "output_format": 0.9932838458819371,
+        "purpose": 0.9997278911564625
+      }
+    },
+    "BiLSTM + rules (hybrid)": {
+      "task_acc": 0.996195652173913,
+      "gap_macro_f1": 0.9915612034358352,
+      "gap_exact_match": 0.9385869565217392,
+      "per_label_f1": {
+        "context": 0.9929539295392954,
+        "audience": 0.9997259523157029,
+        "constraints": 0.9969771915361363,
+        "output_format": 0.968421052631579,
+        "purpose": 0.9997278911564625
+      }
+    }
+  },
+  "manual_test": {
+    "TF-IDF + LogReg": {
+      "task_acc": 0.9369565217391305,
+      "gap_macro_f1": 0.7497826085749637,
+      "gap_exact_match": 0.09510869565217392,
+      "per_label_f1": {
+        "context": 0.7020785219399538,
+        "audience": 0.6689088191330343,
+        "constraints": 0.7580882352941176,
+        "output_format": 0.8734817813765182,
+        "purpose": 0.7463556851311953
+      }
+    },
+    "BiLSTM + attention": {
+      "task_acc": 0.9880434782608696,
+      "gap_macro_f1": 0.7987069545261691,
+      "gap_exact_match": 0.2554347826086957,
+      "per_label_f1": {
+        "context": 0.6759956942949408,
+        "audience": 0.7205468435866506,
+        "constraints": 0.8329963606955115,
+        "output_format": 0.9234042553191489,
+        "purpose": 0.8405916187345933
+      }
+    },
+    "BiLSTM + rules (hybrid)": {
+      "task_acc": 0.9880434782608696,
+      "gap_macro_f1": 0.7955658080394116,
+      "gap_exact_match": 0.25217391304347825,
+      "per_label_f1": {
+        "context": 0.6759956942949408,
+        "audience": 0.7205468435866506,
+        "constraints": 0.8346839546191248,
+        "output_format": 0.9060109289617486,
+        "purpose": 0.8405916187345933
+      }
+    }
+  }
+}
